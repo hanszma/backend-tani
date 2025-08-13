@@ -1,0 +1,234 @@
+[
+    {
+        "id": "6nFBFwM0P1W3Fpea8vew",
+        "name": "Tepung Beras Putih Bersih 500 Gram",
+        "price": 5000,
+        "category": "Produk Olahan",
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751730918/ogxykwjbv6h3apx9fa1x.jpg",
+        "description": "Tepung beras berkualitas tinggi yang dihasilkan dari beras pilihan dan diolah secara higienis. Memiliki tekstur halus dan warna putih bersih, cocok digunakan untuk berbagai jenis masakan dan kue tradisional seperti kue lapis, apem, serabi, hingga bubur.\nDikemas dalam ukuran 500 gram, praktis dan pas untuk kebutuhan dapur sehari-hari.",
+        "createdAt": {
+            "_seconds": 1751730919,
+            "_nanoseconds": 668000000
+        },
+        "stock": 43,
+        "updatedAt": {
+            "_seconds": 1751871796,
+            "_nanoseconds": 528000000
+        }
+    },
+    {
+        "id": "7D0xEgOYTQKcJ1Fy1vkG",
+        "price": 15000,
+        "createdAt": {
+            "_seconds": 1751701054,
+            "_nanoseconds": 130000000
+        },
+        "name": "Benih Bibit Tanaman Padi Kemasan 5Kg",
+        "description": "Benih padi unggulan berkualitas tinggi untuk hasil panen yang lebih maksimal. Dikemas dalam ukuran 5 kg, cocok digunakan untuk lahan pertanian skala kecil hingga menengah. Benih ini memiliki daya tumbuh tinggi, tahan terhadap hama dan penyakit, serta mampu beradaptasi dengan baik di berbagai kondisi tanah.\n\nCocok untuk petani yang menginginkan hasil panen lebih optimal, dengan pertumbuhan tanaman yang seragam dan masa panen yang efisien. Siap tanam dan mudah dalam perawatan.",
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751702112/hj5ptkotxdbxf1mkaaok.jpg",
+        "category": "Benih dan Bibit",
+        "stock": 10,
+        "updatedAt": {
+            "_seconds": 1751702113,
+            "_nanoseconds": 335000000
+        }
+    },
+    {
+        "id": "9TfinTI7VhwkhQtxmQJq",
+        "name": "Insektisida Pengendali Hama Tanaman 250 ml",
+        "price": 30000,
+        "category": "Pestisida",
+        "stock": 40,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751722695/jto2cg5sli3owcjzpqqz.jpg",
+        "description": "Insektisida ini dirancang khusus untuk melindungi tanaman dari serangan berbagai jenis hama seperti wereng, ulat, kutu daun, dan serangga pengganggu lainnya. Dengan formula yang efektif, insektisida ini bekerja cepat membasmi hama sekaligus mencegah kerusakan pada tanaman.\nCocok digunakan untuk berbagai jenis tanaman seperti sayuran, buah-buahan, dan tanaman hias. Penggunaannya mudah, cukup disemprotkan secara merata ke bagian tanaman yang terserang atau berpotensi diserang hama.\nInsektisida Pengendali Hama Tanaman membantu menjaga pertumbuhan tanaman tetap optimal dan hasil panen tetap berkualitas.",
+        "createdAt": {
+            "_seconds": 1751722697,
+            "_nanoseconds": 842000000
+        }
+    },
+    {
+        "id": "A5ezYTXwkfvyvJz20XIw",
+        "name": "Bibit Jagung dengan Kualitas Unggul",
+        "price": 20000,
+        "category": "Benih dan Bibit",
+        "stock": 30,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751717093/owlodqpsntfwbw6kkaa7.jpg",
+        "description": "Bibit jagung ini cocok untuk kamu yang ingin menanam jagung dengan hasil yang bagus. Bibitnya mudah tumbuh, tahan terhadap penyakit, dan bisa ditanam di berbagai jenis tanah maupun cuaca.\n\nDengan menggunakan bibit ini, hasil panen jagung bisa lebih banyak dan berkualitas, karena tongkolnya besar dan padat. Cocok untuk pemula maupun yang sudah berpengalaman menanam jagung.",
+        "createdAt": {
+            "_seconds": 1751717095,
+            "_nanoseconds": 229000000
+        }
+    },
+    {
+        "id": "LCjUP0HuYdeBRMzRMNmy",
+        "name": "Keripik Singkong Renyah 500 Gram",
+        "price": 15000,
+        "category": "Produk Olahan",
+        "stock": 40,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751729376/gut2ijutowpgcqhoxpoy.jpg",
+        "description": "Nikmati kerenyahan keripik singkong pilihan yang diolah dari singkong berkualitas tinggi. Dengan rasa gurih alami dan tekstur renyah, camilan ini cocok dinikmati kapan saja—baik saat bersantai, berkumpul bersama keluarga, atau sebagai teman perjalanan.\n\nDikemas dalam ukuran 500 gram, keripik ini praktis untuk disimpan dan dibagikan. Tanpa bahan pengawet, dibuat secara higienis, dan cocok untuk semua kalangan.",
+        "createdAt": {
+            "_seconds": 1751729377,
+            "_nanoseconds": 694000000
+        }
+    },
+    {
+        "id": "LpSKM2A5qv5rsTC0Byv1",
+        "price": 60000,
+        "category": "Alat Pertanian",
+        "stock": 40,
+        "createdAt": {
+            "_seconds": 1751702700,
+            "_nanoseconds": 607000000
+        },
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751702848/eggjdujfro2pdkrj0mwc.jpg",
+        "name": "Cangkul Besi Berkualitas Tinggi",
+        "description": "Cangkul ini terbuat dari besi yang kuat dan awet, cocok digunakan untuk menggemburkan tanah, membersihkan rumput liar, dan menyiapkan lahan tanam. Mata cangkulnya tajam dan tidak mudah rusak, sehingga bisa digunakan dalam waktu lama.\nPegangannya dirancang agar nyaman saat digunakan dan tidak membuat tangan cepat lelah. Alat ini cocok untuk petani atau siapa pun yang suka berkebun dan butuh alat yang tahan lama serta mudah dipakai.",
+        "updatedAt": {
+            "_seconds": 1751716206,
+            "_nanoseconds": 505000000
+        }
+    },
+    {
+        "id": "M51NoEWvQLufBRXKJdsv",
+        "name": "Botol Semprotan Tanaman Kapasitas 3 Liter",
+        "price": 30000,
+        "category": "Alat Pertanian",
+        "stock": 20,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751702402/gcjpblikkn5h3gwa8od4.jpg",
+        "description": "Botol semprot serbaguna ini dirancang untuk memudahkan penyiraman dan perawatan tanaman secara efisien. Dengan kapasitas 3 liter, alat ini sangat ideal digunakan di kebun rumah, pot tanaman, atau lahan pertanian kecil.\n\nDilengkapi dengan pegangan yang ergonomis dan semprotan yang dapat diatur, botol ini memberikan penyiraman yang merata sekaligus hemat air. Cocok digunakan untuk menyemprot air, pupuk cair, maupun pestisida alami.\n\nTerbuat dari bahan plastik berkualitas tinggi yang kuat dan tahan lama, botol semprot ini menjadi pilihan tepat untuk mendukung kegiatan berkebun dan menanam sehari-hari.",
+        "createdAt": {
+            "_seconds": 1751702403,
+            "_nanoseconds": 681000000
+        }
+    },
+    {
+        "id": "MJ1FQldRZs8SpepYykRD",
+        "name": "Keripik Tempe Gurih Kemasan 200gr",
+        "price": 15000,
+        "category": "Produk Olahan",
+        "stock": 40,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751731787/drdacpq7jqvho3lelse4.jpg",
+        "description": "Keripik tempe ini dibuat dari tempe pilihan yang diiris tipis dan digoreng hingga renyah. Dipadukan dengan bumbu gurih khas, camilan ini cocok untuk dinikmati kapan saja, baik sebagai teman nonton, belajar, atau saat bersantai bersama keluarga.\nDengan kemasan 200 gram yang praktis, keripik tempe ini pas untuk dibawa ke mana saja dan tetap renyah meskipun disimpan.",
+        "createdAt": {
+            "_seconds": 1751731789,
+            "_nanoseconds": 41000000
+        }
+    },
+    {
+        "id": "UY7Bw2reX2W2xIgQYHVU",
+        "name": "Pupuk NPK Mutiara dalam Kemasan Kecil",
+        "price": 15000,
+        "category": "Pupuk",
+        "stock": 20,
+        "description": "Pupuk NPK Mutiara adalah pupuk lengkap yang mengandung unsur hara penting seperti nitrogen (N), fosfor (P), dan kalium (K) yang dibutuhkan tanaman untuk tumbuh sehat dan subur. Pupuk ini cocok digunakan untuk berbagai jenis tanaman, baik sayuran, buah, maupun tanaman hias.\n\nDengan kemasan kecil, pupuk ini praktis dan mudah digunakan, terutama untuk kebun rumah atau lahan pertanian kecil. Penggunaan pupuk NPK Mutiara membantu meningkatkan hasil panen dan kualitas tanaman secara optimal.",
+        "createdAt": {
+            "_seconds": 1751703151,
+            "_nanoseconds": 593000000
+        },
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751703221/nezofuwk4gglhfycogi8.jpg",
+        "updatedAt": {
+            "_seconds": 1751703222,
+            "_nanoseconds": 447000000
+        }
+    },
+    {
+        "id": "VxAdMpusxScYl5wG12pB",
+        "name": "Media Tanam Unggulan untuk Pertanian Berkualitas",
+        "price": 10000,
+        "category": "Alat Pertanian",
+        "stock": 20,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751718118/wouyyxvefspmdf4o5yan.jpg",
+        "description": "Media tanam unggulan ini dibuat dari bahan pilihan yang mampu menyimpan air dan nutrisi dengan baik, sehingga akar tanaman dapat tumbuh kuat dan sehat.\n\nMedia tanam ini cocok untuk berbagai jenis tanaman, seperti sayuran, buah, dan tanaman hias. Dengan menggunakan media ini, hasil panen dan kualitas tanaman bisa meningkat secara signifikan.\n\nSelain itu, media tanam ini juga membantu menjaga kelembapan tanah dan mencegah pertumbuhan gulma, sehingga perawatan tanaman menjadi lebih mudah.",
+        "createdAt": {
+            "_seconds": 1751718119,
+            "_nanoseconds": 685000000
+        }
+    },
+    {
+        "id": "WCjAp0j3wg1vGpifUii0",
+        "name": "Bibit Singkong dengan Kualitas Unggul",
+        "price": 10000,
+        "category": "Benih dan Bibit",
+        "stock": 20,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751717713/pvq3c27ouulpqho64asd.jpg",
+        "description": "Bibit singkong ini cocok buat kamu yang ingin menanam singkong dengan hasil yang banyak dan bagus. Bibitnya mudah tumbuh, tahan terhadap penyakit, dan bisa ditanam di berbagai jenis tanah.\nHasil panennya menghasilkan singkong yang besar dan padat, cocok untuk dimakan langsung atau dijual. Dengan perawatan yang baik, kamu bisa mendapatkan panen yang maksimal.",
+        "createdAt": {
+            "_seconds": 1751717714,
+            "_nanoseconds": 279000000
+        }
+    },
+    {
+        "id": "YPHDiE74jQWTKpkaGCVJ",
+        "name": "Pengusir Hama Berbasis Organik",
+        "price": 34000,
+        "stock": 15,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751722299/h0kjgzfxiyiiefx0ht59.jpg",
+        "description": "Produk ini merupakan solusi alami untuk mengendalikan hama tanpa menggunakan bahan kimia berbahaya. Terbuat dari campuran bahan-bahan organik seperti ekstrak daun mimba, bawang putih, cabai, dan rempah pilihan lainnya, produk ini efektif mengusir berbagai jenis hama seperti kutu daun, ulat, dan wereng.\n\nAman digunakan untuk tanaman sayur, buah, dan tanaman hias. Tidak meninggalkan residu berbahaya, sehingga cocok untuk pertanian organik dan kebun rumah. Penggunaannya pun mudah, cukup disemprotkan secara rutin ke bagian tanaman yang rawan hama.\n\nDengan Pengusir Hama Berbasis Organik, tanaman tetap sehat, hasil panen berkualitas, dan lingkungan tetap terjaga.\n\n",
+        "createdAt": {
+            "_seconds": 1751722301,
+            "_nanoseconds": 177000000
+        },
+        "category": "Pupuk",
+        "updatedAt": {
+            "_seconds": 1751723116,
+            "_nanoseconds": 720000000
+        }
+    },
+    {
+        "id": "a8OFnhCra2mrnbbrMw2K",
+        "name": "Alat Berkebun dan Menanam Minimalis 3 in 1",
+        "price": 15000,
+        "category": "Alat Pertanian",
+        "stock": 30,
+        "description": "Alat Tanam Minimalis 3-in-1 adalah alat praktis untuk berkebun dan menanam yang memiliki tiga fungsi utama: mencangkul, membersihkan rumput, dan menggemburkan tanah. Dengan desain yang sederhana dan ringan, alat ini sangat cocok digunakan di halaman rumah, pot, atau kebun berukuran kecil.\n\nTerbuat dari bahan yang kuat dan tahan lama, alat ini tetap nyaman digunakan berkat pegangan yang ergonomis dan pas di tangan, sehingga tidak membuat tangan cepat pegal. Cocok untuk siapa saja, termasuk pemula yang baru mulai berkebun.",
+        "createdAt": {
+            "_seconds": 1751701560,
+            "_nanoseconds": 599000000
+        },
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751701803/f6yni6xapi8avfesz17v.jpg",
+        "updatedAt": {
+            "_seconds": 1751701804,
+            "_nanoseconds": 699000000
+        }
+    },
+    {
+        "id": "nyMFS8RRpPzI0LQmgEvV",
+        "name": "Keripik Jagung Tipis dan Renyah 250 gram",
+        "price": 15000,
+        "category": "Produk Olahan",
+        "stock": 35000,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751730508/uwxdb7qrfbrrxkimbl2k.jpg",
+        "description": "Camilan gurih yang dibuat dari jagung pilihan dan diolah menjadi keripik tipis dengan kerenyahan maksimal. Rasa jagung yang khas berpadu dengan tekstur renyah membuatnya cocok dinikmati kapan saja, baik saat santai, belajar, maupun berkumpul bersama keluarga.\nDikemas praktis dan higienis, keripik ini menjadi pilihan tepat untuk penggemar camilan ringan namun memuaskan.",
+        "createdAt": {
+            "_seconds": 1751730510,
+            "_nanoseconds": 43000000
+        }
+    },
+    {
+        "id": "sS9oc08wJ7wNz7TTIVgB",
+        "name": "Peyek Kacang Gurih dan Renyah 200gr",
+        "price": 15000,
+        "category": "Produk Olahan",
+        "stock": 30,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751732706/wniavbljxpcy5scu8fpw.jpg",
+        "description": "Peyek Kacang ini menghadirkan cita rasa gurih yang khas dan tekstur renyah yang menggoda selera. Terbuat dari kacang pilihan berkualitas tinggi dan bumbu rempah yang pas, peyek ini cocok sebagai camilan favorit Anda kapan saja. Dikemas praktis dengan berat 200 gram, peyek kacang ini mudah disimpan dan dinikmati bersama keluarga maupun teman.",
+        "createdAt": {
+            "_seconds": 1751732707,
+            "_nanoseconds": 808000000
+        }
+    },
+    {
+        "id": "yi5Iu9bViFxIspZt7lyH",
+        "name": "Pengendalian Hama Organik dengan Pestisida Nabati",
+        "price": 45000,
+        "category": "Pestisida",
+        "stock": 10,
+        "photo": "https://res.cloudinary.com/drejx00vu/image/upload/v1751722115/c3zmi1l2j0vtqt6bqtaw.png",
+        "description": "Pestisida nabati ini terbuat dari bahan-bahan alami seperti daun mimba, bawang putih, cabai, atau serai yang dikenal efektif mengusir dan membunuh hama tanpa merusak lingkungan. Produk ini sangat cocok untuk pertanian organik karena tidak mengandung bahan kimia sintetis, sehingga aman bagi tanaman, tanah, manusia, dan hewan peliharaan.\n\nDigunakan dengan cara disemprotkan langsung ke tanaman, pestisida nabati ini mampu mengendalikan hama seperti kutu daun, ulat, wereng, dan serangga pengganggu lainnya. Cocok untuk digunakan di kebun rumah, lahan pertanian kecil, hingga pertanian organik berskala besar.\n\nDengan penggunaan rutin, produk ini membantu menjaga tanaman tetap sehat dan produktif, sekaligus mendukung praktik pertanian yang berkelanjutan dan ramah lingkungan.",
+        "createdAt": {
+            "_seconds": 1751722117,
+            "_nanoseconds": 386000000
+        }
+    }
+]
